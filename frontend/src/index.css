@@ -1,0 +1,32 @@
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Geist Mono Variable', 'Fira Code', monospace;
+  }
+
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    @apply bg-[#F9FAFB] text-[#111827] antialiased;
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
